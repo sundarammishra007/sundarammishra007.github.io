@@ -1,2 +1,2 @@
 # sundarammishra007.github.io
-Founder portfolio | Coledge, professional journey and freelance website projects
+Full-stack software engineering portfolio | Production platforms, professional journey, freelance and open-source builds
